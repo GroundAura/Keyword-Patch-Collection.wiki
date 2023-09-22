@@ -1,1 +1,7 @@
-Welcome to the Keyword-Patch-Collection wiki!
+# ProjectName
+
+---
+
+Welcome to the ProjectName wiki!
+
+ProjectName is a mod for Skyrim Special Edition.
